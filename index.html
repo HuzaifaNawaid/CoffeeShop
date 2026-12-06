@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alder &amp; Bloom — Specialty Coffee Bar &amp; Micro-Roastery</title>
+  <meta name="description"
+    content="Alder &amp; Bloom is a modern architectural specialty coffee bar and micro-roastery crafting small-batch single-origin espresso, hand-poured filter coffees, and laminated pastries." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body id="top">
+  <!-- Top Ambient Progress Bar (CSS scroll-driven when supported) -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Alder and Bloom Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.25" />
+            <path d="M18 7C13 11.5 13 24.5 18 29C23 24.5 23 11.5 18 7Z" stroke="currentColor" stroke-width="1.25" />
+            <path d="M18 7C19.5 13 16.5 23 18 29" stroke="currentColor" stroke-width="1.25" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Alder &amp; Bloom</span>
+          <span class="brand-sub">Roastery · Est. 2021</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#craft" class="nav-link"><span>Craft</span></a>
+        <a href="#menu" class="nav-link"><span>Menu</span></a>
+        <a href="#origins" class="nav-link"><span>Origins</span></a>
+        <a href="#space" class="nav-link"><span>The Bar</span></a>
+        <a href="#visit" class="nav-link"><span>Visit</span></a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#reserve" class="btn btn-outline btn-sm">
+          <span>Book Tasting</span>
+        </a>
+        <a href="#mobile-menu" class="hamburger" aria-label="Open navigation menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CSS-only Mobile Navigation Drawer (:target closes automatically on link click) -->
+  <aside id="mobile-menu" class="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-drawer-backdrop">
+      <a href="#_" class="drawer-close-overlay" aria-label="Close menu"></a>
+    </div>
+    <div class="mobile-drawer-panel">
+      <div class="drawer-header">
+        <span class="mono-label">Navigation</span>
+        <a href="#_" class="drawer-close-btn" aria-label="Close menu">&times;</a>
+      </div>
+      <nav class="drawer-links">
+        <a href="#craft" class="drawer-link" style="--i: 1">
+          <span class="drawer-num">01</span>
+          <span>Our Craft</span>
+        </a>
+        <a href="#menu" class="drawer-link" style="--i: 2">
+          <span class="drawer-num">02</span>
+          <span>Seasonal Menu</span>
+        </a>
+        <a href="#origins" class="drawer-link" style="--i: 3">
+          <span class="drawer-num">03</span>
+          <span>Single Origins</span>
+        </a>
+        <a href="#space" class="drawer-link" style="--i: 4">
+          <span class="drawer-num">04</span>
+          <span>Brewing Philosophy</span>
+        </a>
+        <a href="#visit" class="drawer-link" style="--i: 5">
+          <span class="drawer-num">05</span>
+          <span>Hours &amp; Location</span>
+        </a>
+      </nav>
+      <div class="drawer-footer">
+        <p class="mono-label">742 Mercer Street · Daily 07:00 – 18:00</p>
+        <a href="#reserve" class="btn btn-primary btn-full">Reserve Tasting Bar</a>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title anim-hero" style="--delay: 0.1s">
+            Slow mornings,
+            <em>precision</em>
+            <span class="hero-title-accent">extracted.</span>
+          </h1>
+
+          <p class="hero-desc anim-hero" style="--delay: 0.28s">
+            An architectural coffee bar dedicated to light-roasted single-origin lots,
+            mineral-balanced water, and unhurried morning rituals on honed travertine stone.
+          </p>
+
+          <div class="hero-cta-group anim-hero" style="--delay: 0.38s">
+            <a href="#menu" class="btn btn-primary btn-shine">
+              <span>Explore Seasonal Menu</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#reserve" class="btn btn-ghost">
+              <span>Reserve Omakase Bar</span>
+            </a>
+          </div>
+
+          <dl class="hero-metrics anim-hero" style="--delay: 0.48s">
+            <div class="metric-item">
+              <dt class="mono-label">Brew Temp</dt>
+              <dd>93.5&deg;C</dd>
+            </div>
+            <div class="metric-item">
+              <dt class="mono-label">Roast Cadence</dt>
+              <dd>Every Tue</dd>
+            </div>
+            <div class="metric-item">
+              <dt class="mono-label">Direct Farms</dt>
+              <dd>14 Origins</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual anim-hero-media" style="--delay: 0.22s">
+          <div class="hero-frame">
+            <img src="assets/hero-espresso.jpg"
+              alt="Handcrafted matte ceramic cup with tulip latte art on travertine stone in warm sunlight"
+              class="hero-img" />
+            <!-- Pure CSS animated steam wisps -->
+            <div class="steam-layer" aria-hidden="true">
+              <span class="steam-wisp wisp-1"></span>
+              <span class="steam-wisp wisp-2"></span>
+              <span class="steam-wisp wisp-3"></span>
+            </div>
+            <div class="hero-frame-border" aria-hidden="true"></div>
+          </div>
+
+          <div class="floating-tasting-card">
+            <div class="floating-card-top">
+              <span class="mono-label">On Bar Today</span>
+              <span class="badge-roast">Light-Med</span>
+            </div>
+            <h2 class="floating-card-title">Guji Hambela, Ethiopia</h2>
+            <p class="floating-card-notes">White Jasmine &middot; Bergamot &middot; Honeyed Peach</p>
+            <div class="floating-card-bar" aria-hidden="true">
+              <span class="bar-fill"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#craft" class="scroll-cue" aria-label="Scroll to our craft">
+        <span class="scroll-cue-line"></span>
+        <span class="mono-label">Scroll</span>
+      </a>
+    </section>
+
+    <!-- Infinite Marquee Strip -->
+    <div class="marquee-strip" aria-label="Current roastery highlights">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Ethiopia Guji Hambela &mdash; Washed</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span>Colombia Huila Pink Bourbon &mdash; Honey</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span>Kenya Nyeri Kamwangi &mdash; SL28</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span>Cardamom Morning Laminates &mdash; 07:00 Bake</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span>Kyoto Uji Ceremonial Matcha</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Ethiopia Guji Hambela &mdash; Washed</span>
+          <span class="marquee-sep">&#10022;</span>
+          <span>Colombia Huila Pink Bourbon &mdash; Honey</span>
+          <span class="marquee-sep">&#10022;</span>
+          <span>Kenya Nyeri Kamwangi &mdash; SL28</span>
+          <span class="marquee-sep">&#10022;</span>
+          <span>Cardamom Morning Laminates &mdash; 07:00 Bake</span>
+          <span class="marquee-sep">&#10022;</span>
+          <span>Kyoto Uji Ceremonial Matcha</span>
+          <span class="marquee-sep">&#10022;</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Craft / Editorial Philosophy Section -->
+    <section id="craft" class="section craft-section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="mono-label">01 / Philosophy</span>
+          <h2 class="section-title">
+            Water chemistry meets <em>tactile hospitality</em>.
+          </h2>
+        </div>
+
+        <div class="craft-bento">
+          <article class="craft-card craft-card-large reveal-on-scroll">
+            <div class="craft-media">
+              <img src="assets/pourover-craft.jpg"
+                alt="Barista pouring hot water from a gooseneck kettle into a ceramic V60 dripper" loading="lazy" />
+            </div>
+            <div class="craft-body">
+              <span class="mono-label">Hand-Poured Ritual</span>
+              <h3>Three-pulse bloom, zero haste.</h3>
+              <p>
+                Every filter cup is brewed to order through custom remineralized water at 55 ppm
+                total hardness, preserving delicate florals and sparkling stone-fruit acidity.
+              </p>
+              <a href="#origins" class="text-link">
+                <span>Inspect roast profiles</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="craft-card craft-card-tall reveal-on-scroll">
+            <div class="craft-media">
+              <img src="assets/signature-cold.jpg"
+                alt="Layered iced espresso tonic with blood orange beside a cardamom croissant" loading="lazy" />
+            </div>
+            <div class="craft-body">
+              <span class="mono-label">Signature &amp; Bakery</span>
+              <h3>Botanical tonics &amp; cultured butter.</h3>
+              <p>
+                House-reduced citrus shrubs, cold-steeped cascara, and 72-hour fermented sourdough croissants pulled
+                warm from the deck oven each morning.
+              </p>
+            </div>
+          </article>
+
+          <article class="craft-card craft-card-stat reveal-on-scroll">
+            <div class="stat-rings" aria-hidden="true">
+              <span class="ring ring-1"></span>
+              <span class="ring ring-2"></span>
+              <span class="ring ring-3"></span>
+            </div>
+            <span class="mono-label">Extraction Precision</span>
+            <div class="big-stat">1 : 16.5</div>
+            <p>Golden filter ratio calibrated every morning before doors open at 07:00.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSS-Only Interactive Menu Section -->
+    <section id="menu" class="section menu-section">
+      <div class="container">
+        <div class="menu-top reveal-on-scroll">
+          <div>
+            <span class="mono-label">02 / Curated Menu</span>
+            <h2 class="section-title">Seasonal Bar &amp; <em>Larder</em></h2>
+          </div>
+          <p class="section-lead">
+            Select a category below to filter the bar. Oat, almond, and organic pasture-raised milk steamed to 60&deg;C
+            at no surcharge.
+          </p>
+        </div>
+
+        <!-- CSS-only Radio Tabs -->
+        <div class="menu-tabs-wrapper">
+          <input type="radio" name="menu-filter" id="tab-all" class="menu-radio" checked />
+          <input type="radio" name="menu-filter" id="tab-espresso" class="menu-radio" />
+          <input type="radio" name="menu-filter" id="tab-filter" class="menu-radio" />
+          <input type="radio" name="menu-filter" id="tab-cold" class="menu-radio" />
+          <input type="radio" name="menu-filter" id="tab-bakery" class="menu-radio" />
+
+          <div class="menu-tab-bar" role="tablist" aria-label="Menu categories">
+            <label for="tab-all" class="menu-tab" role="tab">All Offerings</label>
+            <label for="tab-espresso" class="menu-tab" role="tab">Espresso</label>
+            <label for="tab-filter" class="menu-tab" role="tab">Pour-Over</label>
+            <label for="tab-cold" class="menu-tab" role="tab">Cold &amp; Signatures</label>
+            <label for="tab-bakery" class="menu-tab" role="tab">Artisan Bakery</label>
+          </div>
+
+          <div class="menu-grid">
+            <!-- Espresso -->
+            <article class="menu-card" data-category="espresso">
+              <div class="menu-card-head">
+                <span class="menu-cat-tag">Espresso</span>
+                <span class="menu-price">$4.75</span>
+              </div>
+              <h3 class="menu-item-title">Single-Origin Cortado</h3>
+              <p class="menu-item-desc">Double ristretto paired with equal parts silky textured milk in hand-thrown
+                ceramic.</p>
+              <div class="menu-notes">
+                <span>Roasted Hazelnut</span>
+                <span>Dark Fig</span>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="espresso">
+              <div class="menu-card-head">
+                <span class="menu-cat-tag">Espresso</span>
+                <span class="menu-price">$5.50</span>
+              </div>
+              <h3 class="menu-item-title">Velvet Flat White</h3>
+              <p class="menu-item-desc">19g washed Colombian espresso folded into glossy 58&deg;C microfoam.</p>
+              <div class="menu-notes">
+                <span>Panela</span>
+                <span>Cacao Nib</span>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="espresso">
+              <div class="menu-card-head">
+                <span class="menu-cat-tag">Espresso</span>
+                <span class="menu-price">$6.25</span>
+              </div>
+              <h3 class="menu-item-title">One &amp; One Flight</h3>
+              <p class="menu-item-desc">A straight espresso alongside a macchiato from the same rotating micro-lot.</p>
+              <div class="menu-notes">
+                <span>Bergamot</span>
+                <span>Sweet Cream</span>
+              </div>
+            </article>
+
+            <!-- Pour-Over -->
+            <article class="menu-card" data-category="filter">
+              <div class="menu-card-head">
+                <span class="menu-cat-tag">Pour-Over</span>
+                <span class="menu-price">$7.00</span>
+              </div>
+              <h3 class="menu-item-title">Hario V60 &mdash; Guji Hambela</h3>
+              <p class="menu-item-desc">High-elevation Ethiopian heirloom, washed process. Brewed tableside in glass
+                carafe.</p>
+              <div class="menu-notes">
+                <span>Jasmine</span>
+                <span>White Peach</span>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="filter">
+              <div class="menu-card-head">
+                <span class="menu-cat-tag">Pour-Over</span>
+                <span class="menu-price">$8.50</span>
+              </div>
+              <h3 class="menu-item-title">Origami &mdash; Pink Bourbon</h3>
+              <p class="menu-item-desc">Anaerobic honey-processed micro-lot from Huila, Colombia. Syrupy body, vibrant
+                finish.</p>
+              <div class="menu-notes">
+                <span>Blood Orange</span>
+                <span>Hibiscus</span>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="filter">
+              <div class="menu-card-head">
+                <span class="menu-cat-tag">Pour-Over</span>
+                <span class="menu-price">$7.50</span>
+              </div>
+              <h3 class="menu-item-title">Kalita Wave &mdash; Kenya Nyeri</h3>
+              <p class="menu-item-desc">Classic SL28 &amp; SL34 cultivars with crisp, winey acidity and caramel
+                sweetness.</p>
+              <div class="menu-notes">
+                <span>Blackcurrant</span>
+                <span>Rhubarb</span>
+              </div>
+            </article>
+
+            <!-- Cold & Signatures -->
+            <article class="menu-card" data-category="cold">
+              <div class="menu-card-head">
+                <span class="menu-cat-tag">Signature</span>
+                <span class="menu-price">$6.75</span>
+              </div>
+              <h3 class="menu-item-title">Charred Blood Orange Tonic</h3>
+              <p class="menu-item-desc">Double bright espresso layered over botanical quinine tonic and rosemary oil.
+              </p>
+              <div class="menu-notes">
+                <span>Citrus Peel</span>
+                <span>Effervescent</span>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="cold">
+              <div class="menu-card-head">
+                <span class="menu-cat-tag">Signature</span>
+                <span class="menu-price">$7.00</span>
+              </div>
+              <h3 class="menu-item-title">Smoked Maple Oat Shaken</h3>
+              <p class="menu-item-desc">Shaken double espresso with Vermont barrel-aged maple, sea salt, and toasted oat
+                cream.</p>
+              <div class="menu-notes">
+                <span>Warm Oak</span>
+                <span>Salted Caramel</span>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="cold">
+              <div class="menu-card-head">
+                <span class="menu-cat-tag">Signature</span>
+                <span class="menu-price">$6.50</span>
+              </div>
+              <h3 class="menu-item-title">Uji Ceremonial Matcha Cloud</h3>
+              <p class="menu-item-desc">First-harvest stone-milled Uji matcha hand-whisked over oat milk and yuzu foam.
+              </p>
+              <div class="menu-notes">
+                <span>Umami</span>
+                <span>Yuzu Zest</span>
+              </div>
+            </article>
+
+            <!-- Artisan Bakery -->
+            <article class="menu-card" data-category="bakery">
+              <div class="menu-card-head">
+                <span class="menu-cat-tag">Bakery</span>
+                <span class="menu-price">$5.25</span>
+              </div>
+              <h3 class="menu-item-title">Cardamom Knot Croissant</h3>
+              <p class="menu-item-desc">27-layer laminated sourdough pastry glazed with freshly cracked green cardamom
+                syrup.</p>
+              <div class="menu-notes">
+                <span>Cultured Butter</span>
+                <span>Spiced Sugar</span>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="bakery">
+              <div class="menu-card-head">
+                <span class="menu-cat-tag">Bakery</span>
+                <span class="menu-price">$5.75</span>
+              </div>
+              <h3 class="menu-item-title">Black Sesame Kouign-Amann</h3>
+              <p class="menu-item-desc">Caramelized Breton pastry crusted with toasted black sesame and flaky Maldon
+                salt.</p>
+              <div class="menu-notes">
+                <span>Nutty Crisp</span>
+                <span>Burnt Sugar</span>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="bakery">
+              <div class="menu-card-head">
+                <span class="menu-cat-tag">Bakery</span>
+                <span class="menu-price">$6.00</span>
+              </div>
+              <h3 class="menu-item-title">Brown Butter Almond Bostock</h3>
+              <p class="menu-item-desc">Toasted brioche soaked in orange-blossom syrup, baked under almond frangipane.
+              </p>
+              <div class="menu-notes">
+                <span>Frangipane</span>
+                <span>Orange Blossom</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Single-Origin Interactive Flip Cards & Roastery Section -->
+    <section id="origins" class="section origins-section">
+      <div class="container">
+        <div class="origins-layout">
+          <div class="origins-intro reveal-on-scroll">
+            <span class="mono-label">03 / Micro-Roastery</span>
+            <h2 class="section-title">Small-batch bags, <em>hover to flip</em> recipe specs.</h2>
+            <p>
+              We roast weekly on a 12kg Loring smart roaster, focusing on clean thermal transfer
+              and gentle development so origin terroir speaks louder than the roast.
+            </p>
+            <div class="roast-showcase-photo">
+              <img src="assets/roastery-beans.jpg"
+                alt="Freshly roasted specialty coffee beans in a speckled stoneware scoop on linen" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="origin-cards-grid">
+            <!-- 3D Flip Card 1 -->
+            <div class="flip-card reveal-on-scroll" tabindex="0">
+              <div class="flip-card-inner">
+                <div class="flip-face flip-front">
+                  <div class="flip-top">
+                    <span class="mono-label">LOT #041</span>
+                    <span class="origin-flag">Ethiopia</span>
+                  </div>
+                  <div class="flip-center">
+                    <h3>Guji Hambela</h3>
+                    <p class="flip-notes">Jasmine &middot; Bergamot &middot; Peach</p>
+                  </div>
+                  <div class="flip-bars">
+                    <div class="spec-row">
+                      <span>Acidity</span>
+                      <div class="spec-meter"><span style="--val: 86%"></span></div>
+                    </div>
+                    <div class="spec-row">
+                      <span>Sweetness</span>
+                      <div class="spec-meter"><span style="--val: 90%"></span></div>
+                    </div>
+                    <div class="spec-row">
+                      <span>Body</span>
+                      <div class="spec-meter"><span style="--val: 62%"></span></div>
+                    </div>
+                  </div>
+                  <span class="flip-hint mono-label">Hover / Focus for Brew Recipe &rarr;</span>
+                </div>
+
+                <div class="flip-face flip-back">
+                  <span class="mono-label">Roaster's Recipe</span>
+                  <h3>Guji Hambela &mdash; V60</h3>
+                  <dl class="recipe-list">
+                    <div>
+                      <dt>Elevation</dt>
+                      <dd>2,150 masl</dd>
+                    </div>
+                    <div>
+                      <dt>Process</dt>
+                      <dd>Washed Heirloom</dd>
+                    </div>
+                    <div>
+                      <dt>Dose / Yield</dt>
+                      <dd>15g &rarr; 250g</dd>
+                    </div>
+                    <div>
+                      <dt>Water Temp</dt>
+                      <dd>94&deg;C</dd>
+                    </div>
+                    <div>
+                      <dt>Total Time</dt>
+                      <dd>2:45 min</dd>
+                    </div>
+                  </dl>
+                  <span class="bag-price">$22 / 250g Bag</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3D Flip Card 2 -->
+            <div class="flip-card reveal-on-scroll" tabindex="0">
+              <div class="flip-card-inner">
+                <div class="flip-face flip-front">
+                  <div class="flip-top">
+                    <span class="mono-label">LOT #044</span>
+                    <span class="origin-flag">Colombia</span>
+                  </div>
+                  <div class="flip-center">
+                    <h3>Finca El Mirador</h3>
+                    <p class="flip-notes">Blood Orange &middot; Honey &middot; Cacao</p>
+                  </div>
+                  <div class="flip-bars">
+                    <div class="spec-row">
+                      <span>Acidity</span>
+                      <div class="spec-meter"><span style="--val: 78%"></span></div>
+                    </div>
+                    <div class="spec-row">
+                      <span>Sweetness</span>
+                      <div class="spec-meter"><span style="--val: 94%"></span></div>
+                    </div>
+                    <div class="spec-row">
+                      <span>Body</span>
+                      <div class="spec-meter"><span style="--val: 82%"></span></div>
+                    </div>
+                  </div>
+                  <span class="flip-hint mono-label">Hover / Focus for Brew Recipe &rarr;</span>
+                </div>
+
+                <div class="flip-face flip-back">
+                  <span class="mono-label">Roaster's Recipe</span>
+                  <h3>Pink Bourbon &mdash; Espresso</h3>
+                  <dl class="recipe-list">
+                    <div>
+                      <dt>Elevation</dt>
+                      <dd>1,850 masl</dd>
+                    </div>
+                    <div>
+                      <dt>Process</dt>
+                      <dd>Anaerobic Honey</dd>
+                    </div>
+                    <div>
+                      <dt>Dose / Yield</dt>
+                      <dd>19g &rarr; 42g</dd>
+                    </div>
+                    <div>
+                      <dt>Water Temp</dt>
+                      <dd>93&deg;C</dd>
+                    </div>
+                    <div>
+                      <dt>Shot Time</dt>
+                      <dd>29 sec</dd>
+                    </div>
+                  </dl>
+                  <span class="bag-price">$24 / 250g Bag</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3D Flip Card 3 -->
+            <div class="flip-card reveal-on-scroll" tabindex="0">
+              <div class="flip-card-inner">
+                <div class="flip-face flip-front">
+                  <div class="flip-top">
+                    <span class="mono-label">LOT #047</span>
+                    <span class="origin-flag">Guatemala</span>
+                  </div>
+                  <div class="flip-center">
+                    <h3>Huehuetenango</h3>
+                    <p class="flip-notes">Marzipan &middot; Red Apple &middot; Praline</p>
+                  </div>
+                  <div class="flip-bars">
+                    <div class="spec-row">
+                      <span>Acidity</span>
+                      <div class="spec-meter"><span style="--val: 68%"></span></div>
+                    </div>
+                    <div class="spec-row">
+                      <span>Sweetness</span>
+                      <div class="spec-meter"><span style="--val: 88%"></span></div>
+                    </div>
+                    <div class="spec-row">
+                      <span>Body</span>
+                      <div class="spec-meter"><span style="--val: 88%"></span></div>
+                    </div>
+                  </div>
+                  <span class="flip-hint mono-label">Hover / Focus for Brew Recipe &rarr;</span>
+                </div>
+
+                <div class="flip-face flip-back">
+                  <span class="mono-label">Roaster's Recipe</span>
+                  <h3>Caturra &mdash; Kalita Wave</h3>
+                  <dl class="recipe-list">
+                    <div>
+                      <dt>Elevation</dt>
+                      <dd>1,920 masl</dd>
+                    </div>
+                    <div>
+                      <dt>Process</dt>
+                      <dd>Sun-Dried Washed</dd>
+                    </div>
+                    <div>
+                      <dt>Dose / Yield</dt>
+                      <dd>18g &rarr; 290g</dd>
+                    </div>
+                    <div>
+                      <dt>Water Temp</dt>
+                      <dd>92&deg;C</dd>
+                    </div>
+                    <div>
+                      <dt>Total Time</dt>
+                      <dd>3:05 min</dd>
+                    </div>
+                  </dl>
+                  <span class="bag-price">$20 / 250g Bag</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3D Flip Card 4 -->
+            <div class="flip-card reveal-on-scroll" tabindex="0">
+              <div class="flip-card-inner">
+                <div class="flip-face flip-front">
+                  <div class="flip-top">
+                    <span class="mono-label">LOT #049</span>
+                    <span class="origin-flag">Kenya</span>
+                  </div>
+                  <div class="flip-center">
+                    <h3>Nyeri Kamwangi</h3>
+                    <p class="flip-notes">Blackcurrant &middot; Grapefruit &middot; Cane</p>
+                  </div>
+                  <div class="flip-bars">
+                    <div class="spec-row">
+                      <span>Acidity</span>
+                      <div class="spec-meter"><span style="--val: 95%"></span></div>
+                    </div>
+                    <div class="spec-row">
+                      <span>Sweetness</span>
+                      <div class="spec-meter"><span style="--val: 84%"></span></div>
+                    </div>
+                    <div class="spec-row">
+                      <span>Body</span>
+                      <div class="spec-meter"><span style="--val: 72%"></span></div>
+                    </div>
+                  </div>
+                  <span class="flip-hint mono-label">Hover / Focus for Brew Recipe &rarr;</span>
+                </div>
+
+                <div class="flip-face flip-back">
+                  <span class="mono-label">Roaster's Recipe</span>
+                  <h3>SL28 / SL34 &mdash; Iced Flash</h3>
+                  <dl class="recipe-list">
+                    <div>
+                      <dt>Elevation</dt>
+                      <dd>1,880 masl</dd>
+                    </div>
+                    <div>
+                      <dt>Process</dt>
+                      <dd>Double Washed</dd>
+                    </div>
+                    <div>
+                      <dt>Dose / Yield</dt>
+                      <dd>20g &rarr; 180g + 120g ice</dd>
+                    </div>
+                    <div>
+                      <dt>Water Temp</dt>
+                      <dd>95&deg;C</dd>
+                    </div>
+                    <div>
+                      <dt>Total Time</dt>
+                      <dd>2:30 min</dd>
+                    </div>
+                  </dl>
+                  <span class="bag-price">$25 / 250g Bag</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSS-Only Animated Accordion FAQ / Bar Details -->
+    <section id="space" class="section space-section">
+      <div class="container space-grid">
+        <div class="space-left reveal-on-scroll">
+          <span class="mono-label">04 / The Tasting Bar</span>
+          <h2 class="section-title">Designed for quiet focus &amp; <em>unhurried conversation</em>.</h2>
+          <p>
+            Our 14-seat travertine bar brings guests directly beside the espresso and pour-over workflow.
+            Ask about our Friday morning public cuppings or weekend coffee omakase flights.
+          </p>
+          <div class="space-highlights">
+            <div class="highlight-pill">Acoustic Plaster Ceilings</div>
+            <div class="highlight-pill">Laptop-Free Tasting Bar</div>
+            <div class="highlight-pill">Friday 10:00 Cupping</div>
+          </div>
+        </div>
+
+        <div class="accordion-list reveal-on-scroll">
+          <details class="accordion-item" open>
+            <summary class="accordion-trigger">
+              <span>What is the weekend Coffee Omakase Flight?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <p>
+                  A 45-minute guided three-course tasting at the slow bar: one single-origin washed filter,
+                  one anaerobic espresso tonic, and a milk course paired with warm cardamom laminated pastry ($28 per
+                  guest).
+                </p>
+              </div>
+            </div>
+          </details>
+
+          <details class="accordion-item">
+            <summary class="accordion-trigger">
+              <span>Do you grind whole-bean bags to order?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <p>
+                  Yes &mdash; while we always recommend grinding right before brewing, we happily dial in your bag
+                  on our Mahlkonig EK43S for espresso, AeroPress, V60, Chemex, or French press.
+                </p>
+              </div>
+            </div>
+          </details>
+
+          <details class="accordion-item">
+            <summary class="accordion-trigger">
+              <span>Is Wi-Fi available for remote work?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <p>
+                  Our communal walnut table along the sunlit courtyard window welcomes laptops Monday through Friday
+                  until 16:00.
+                  The central travertine bar remains screen-free all week.
+                </p>
+              </div>
+            </div>
+          </details>
+
+          <details class="accordion-item">
+            <summary class="accordion-trigger">
+              <span>Are your pastries baked in-house?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <p>
+                  Every croissant, kouign-amann, and bostock is laminated and baked on-site starting at 04:30 using
+                  organic stone-milled flour and European-style cultured butter.
+                </p>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Hours Section -->
+    <section id="visit" class="section visit-section">
+      <div class="container">
+        <div class="visit-card reveal-on-scroll">
+          <div class="visit-info">
+            <span class="mono-label">05 / Visit Alder &amp; Bloom</span>
+            <h2 class="section-title">Come by for the <em>first pour</em>.</h2>
+            <p class="visit-address">
+              742 Mercer Street, Suite B<br />
+              Arts District &middot; Walk-ins always welcome
+            </p>
+            <div class="visit-cta">
+              <a href="#reserve" class="btn btn-primary btn-shine">
+                <span>Book Tasting Seat</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="mailto:hello@alderandbloom.coffee" class="btn btn-outline-light">
+                <span>hello@alderandbloom.coffee</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="visit-hours">
+            <h3 class="mono-label">Roastery &amp; Bar Hours</h3>
+            <ul class="hours-list">
+              <li><span>Monday &ndash; Friday</span><span>07:00 &ndash; 18:00</span></li>
+              <li><span>Saturday</span><span>07:30 &ndash; 19:00</span></li>
+              <li><span>Sunday</span><span>08:00 &ndash; 17:00</span></li>
+              <li class="hours-highlight"><span>Public Cupping (Fri)</span><span>10:00 &ndash; 11:00</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Alder &amp; Bloom</span>
+        <p>Small-batch specialty coffee &amp; morning bakery.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#craft">Craft</a>
+        <a href="#menu">Menu</a>
+        <a href="#origins">Origins</a>
+        <a href="#space">The Bar</a>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+      <p class="footer-copy mono-label">&copy; 2026 Alder &amp; Bloom Roastery &middot; Built purely in HTML &amp; CSS
+      </p>
+    </div>
+  </footer>
+
+  <!-- CSS-Only Tasting Reservation Modal (:target) -->
+  <div id="reserve" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <a href="#_" class="modal-backdrop" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="mono-label">Weekend Slow Bar</span>
+          <h2 id="modal-title">Reserve a Tasting Seat</h2>
+        </div>
+        <a href="#_" class="modal-close" aria-label="Close reservation dialog">&times;</a>
+      </div>
+
+      <form class="booking-form" action="#booked" method="get">
+        <div class="field-group">
+          <input type="text" id="guest-name" name="name" placeholder=" " required />
+          <label for="guest-name">Your Name</label>
+        </div>
+
+        <div class="field-group">
+          <input type="email" id="guest-email" name="email" placeholder=" " required />
+          <label for="guest-email">Email Address</label>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <select id="guest-flight" name="flight" required>
+              <option value="omakase">3-Course Omakase ($28)</option>
+              <option value="cupping">Friday Cupping (Complimentary)</option>
+              <option value="espresso">Single-Origin Espresso Flight ($16)</option>
+            </select>
+            <label for="guest-flight" class="select-label">Experience</label>
+          </div>
+
+          <div class="field-group">
+            <select id="guest-party" name="party" required>
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+            </select>
+            <label for="guest-party" class="select-label">Party Size</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full btn-shine">
+          <span>Request Bar Seating</span>
+          <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+        </button>
+        <p class="form-note mono-label">No prepayment required &middot; Pure CSS animated dialog</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- CSS-Only Reservation Confirmation Toast (:target) -->
+  <div id="booked" class="toast-banner" role="status" aria-live="polite">
+    <div class="toast-content">
+      <span class="toast-dot" aria-hidden="true"></span>
+      <div>
+        <strong>Tasting request received</strong>
+        <p>We&rsquo;ll confirm your travertine bar seat by email shortly.</p>
+      </div>
+    </div>
+    <a href="#_" class="toast-close" aria-label="Dismiss notification">&times;</a>
+  </div>
+</body>
+
+</html>
